@@ -1,6 +1,11 @@
 #include "tasks/tasks.h"
 #include "sha256_util.h"
 
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+
 int main(int argc, char *argv[]) {
   if (argc < 2) {
     printf("Must provide a given task");
@@ -40,5 +45,5 @@ int main(int argc, char *argv[]) {
 
 OPENSSL_PATH=$(brew --prefix openssl)
 
-gcc main.c tasks/task_1a.c tasks/task_1b.c tasks/task_1c.c sha256_util.c -o sha256_lab -I${OPENSSL_PATH}/include -L${OPENSSL_PATH}/lib -lcrypto -lm
+gcc -O3 -march=native main.c tasks/task_1a.c tasks/task_1b.c tasks/task_1c.c sha256_util.c -o sha256_lab -I${OPENSSL_PATH}/include -L${OPENSSL_PATH}/lib -lcrypto -lm
 */

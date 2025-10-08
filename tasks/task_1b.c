@@ -1,6 +1,10 @@
 #include "tasks.h"
 #include "../sha256_util.h"
 
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
 void task_1b(const char *input) {
   size_t len1 = strlen(input);
 

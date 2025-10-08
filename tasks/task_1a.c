@@ -1,6 +1,9 @@
 #include "tasks.h"
 #include "../sha256_util.h"
 
+#include <stdio.h>
+#include <string.h>
+
 void task_1a(const char *input) {
   size_t len;
   unsigned char digest[SHA256_DIGEST_LENGTH];
